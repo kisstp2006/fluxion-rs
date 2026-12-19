@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // gameplay_module.rs — Rune modules for gameplay scripts
 //

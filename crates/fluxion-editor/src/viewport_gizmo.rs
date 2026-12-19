@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // viewport_gizmo.rs — Rust-side 3D transform gizmo
 //

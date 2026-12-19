@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // vm.rs — RuneVm: compile, run, hot-reload Rune scripts
 // ============================================================

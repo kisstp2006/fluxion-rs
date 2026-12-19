@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // project_chooser.rs — Startup project chooser screen
 //

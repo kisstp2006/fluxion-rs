@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ── LSP process manager ───────────────────────────────────────────────────────
 //
 // Owns the `fluxion-rune-lsp` child process.

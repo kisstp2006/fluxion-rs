@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // debug_lines.wgsl — Immediate-mode debug line overlay
 //

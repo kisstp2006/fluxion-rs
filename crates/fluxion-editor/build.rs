@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // build.rs — FluxionRS Editor
 //
 // Copies the two runtime asset directories into the Cargo output directory

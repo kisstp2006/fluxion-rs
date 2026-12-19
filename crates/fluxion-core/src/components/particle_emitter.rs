@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // fluxion-core — GPU-style particle emitter (CPU simulation MVP)
 //

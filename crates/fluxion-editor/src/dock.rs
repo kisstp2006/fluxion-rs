@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // dock.rs — egui_dock layout and Rune panel dispatch
 //

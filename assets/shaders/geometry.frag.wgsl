@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // geometry.frag.wgsl — GBuffer fill fragment shader
 //

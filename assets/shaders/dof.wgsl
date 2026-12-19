@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // dof.wgsl — Depth of Field (Bokeh DoF, single-pass approximation)
 //

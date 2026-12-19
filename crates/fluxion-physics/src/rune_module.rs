@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // fluxion-physics/rune_module.rs — fluxion::physics Rune module
 //

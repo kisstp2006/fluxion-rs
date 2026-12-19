@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Poll the first connected gamepad via gilrs (native only).
 
 #[cfg(not(target_arch = "wasm32"))]

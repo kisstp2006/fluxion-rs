@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // toolbar.rs — Play / Pause / Stop toolbar + transform mode
 // ============================================================

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // dts_export.rs — Write combined TypeScript .d.ts files
 //

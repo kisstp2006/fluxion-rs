@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // shadow_depth.wgsl — Shadow map depth-only pass
 //

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // hot_reload.rs — file watcher + incremental Rune recompile
 //

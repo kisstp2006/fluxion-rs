@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // bloom_blur.wgsl — Kawase dual-pass blur
 //

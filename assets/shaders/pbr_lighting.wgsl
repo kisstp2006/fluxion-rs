@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // pbr_lighting.wgsl — Deferred PBR lighting pass
 //

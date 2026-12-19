@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // auto_binding.rs — native Rune modules for the engine API
 //

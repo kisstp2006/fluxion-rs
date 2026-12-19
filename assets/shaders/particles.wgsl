@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 // ============================================================
 // Instanced billboard particles — overlay pass (after tonemap)
 // ============================================================

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 pub mod ui_module;
 pub mod world_module;
 pub mod viewport_module;
